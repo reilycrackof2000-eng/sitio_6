@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0b0b;
+    color: white;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    background-color: #111;
+    padding: 15px 30px;
+}
+
+.logo h1 {
+    color: #e50914;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    justify-content: end;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #e50914;
+}
+
+.banner {
+    display: grid;
+    place-items: center;
+    text-align: center;
+    height: 300px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4');
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-content h2 {
+    font-size: 2.5em;
+}
+
+.banner-content p {
+    margin: 10px 0 20px;
+}
+
+button {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b20710;
+}
+
+main {
+    display: grid;
+    gap: 40px;
+    padding: 40px;
+}
+
+.cartelera h2 {
+    margin-bottom: 20px;
+}
+
+.peliculas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.pelicula {
+    background-color: #1c1c1c;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.pelicula:hover {
+    transform: scale(1.05);
+}
+
+.pelicula span {
+    font-size: 0.9em;
+    color: #aaa;
+}
+
+.estrenos-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.estrenos-lista div {
+    background-color: #1c1c1c;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.promo {
+    background-color: #e50914;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+    .header {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .menu {
+        justify-content: center;
+        grid-template-columns: repeat(2, auto);
+    }
+
+    .banner {
+        height: 220px;
+    }
+}
